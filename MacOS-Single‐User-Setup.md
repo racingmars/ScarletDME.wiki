@@ -12,7 +12,7 @@ $ make
 
 ScarletDME is now built. We will manually install, *not* use the make install rule.
 
-(we're still in the src directory)
+(we're still in the `${HOME}/qm/src` directory)
 
 ```
 $ cp -r qmsys ..
