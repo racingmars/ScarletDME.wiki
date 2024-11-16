@@ -1,6 +1,6 @@
 On my MacBook, I want to run ScarletDME but I don't want the installation to touch anything outside of my home directory, I don't want to create special users and groups for ScarletDME, etc.
 
-This is how I build and install a "single-user" instance for my user. I will have everything under my home directory at `/Users/mwilson/qm`, so qmsys will be `/Users/mwilson/qm/qmsys`, my config file will be at `/Users/mwilson/qm/scarlet.conf`, and if I want to create additional accounts, I will create them as directories under `/Users/mwilson/qm`. I'll keep the source repository at `/Users/mwilson/src`. In the commands below, we'll use `${HOME}` for your home directory.
+This is how I build and install a "single-user" instance for my user. I will have everything under my home directory at `/Users/mwilson/qm`, so qmsys will be `/Users/mwilson/qm/qmsys`, my config file will be at `/Users/mwilson/qm/scarlet.conf`, and if I want to create additional accounts, I will create them as directories under `/Users/mwilson/qm`. I'll keep the source repository at `/Users/mwilson/qm/src`. In the commands below, we'll use `${HOME}` for your home directory.
 
 ```
 $ mkdir -p ${HOME}/qm
